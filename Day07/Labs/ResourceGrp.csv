@@ -1,0 +1,5 @@
+﻿ResourceGroupName,Location,Owner,Environment
+Shraddha-ROOT-rg,centralindia,Shraddha,Root
+Shraddha-SUBROOT-rg,centralindia,Shraddha,SubRoot
+Shraddha-TEST-rg,centralindia,Shraddha,Test
+Shraddha-STATION-rg,centralindia,Shraddha,Station

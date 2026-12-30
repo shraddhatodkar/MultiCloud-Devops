@@ -1,9 +1,9 @@
-# 1)RBAC in AWS, Azure and GCP ?
+# (1)RBAC in AWS, Azure and GCP ?
 -RBAC stands for Role-Based Access Control.
 -RBAC is a security mechanism used in cloud platforms to control who can access which resources and what actions they can perform.
 -In simple words, RBAC gives permissions to users based on their assigned roles instead of giving every user full access.
 
-# 2)Why do we use RBAC?
+# (2)Why do we use RBAC?
 Suppose a company uses AWS, Azure and GCP.
 There are three employees:
 - Admin: Can manage users and cloud resources.
@@ -11,7 +11,7 @@ There are three employees:
 - Viewer: Can only view resources, not modify them.
 Instead of giving everyone the same permissions, RBAC assigns different roles.
 
-# 3).How does RBAC work?
+# (3).How does RBAC work?
 1. User
 Employee / Developer / Admin
 2. Role Assignment
@@ -36,7 +36,7 @@ Example: Give a developer permission to access an S3 bucket but not delete it.
 Azure uses RBAC to assign roles to users, groups, and applications.
 - Owner: Full management access, including assigning roles.
 - Contributor: Can create and manage resources but cannot assign roles.
-- Reader: Can only view resources.
+- Reader: Can only view resource
 - User Access Administrator: Can manage access assignments.
 Example: Give an employee Reader access to an Azure Virtual Machine.
 
@@ -52,7 +52,7 @@ Scope means the boundary or level at which permissions are applied.
 -For example, you can give someone access to an entire cloud subscription or only one particular resource.
 -Each cloud provider has a different scope hierarchy.
 
-a)AWS scope
+# (a)AWS scope
 AWS Organization
      ↓
 AWS Account
@@ -62,7 +62,7 @@ AWS Service
 Specific Resource (S3 Bucket, EC2)
 
 Note: This is a simplified resource hierarchy, not a strict IAM RBAC scope hierarchy.
-b)Azure scope
+# (b)Azure scope
 Management Group
      ↓
 Subscription
@@ -72,7 +72,7 @@ Resource Group
 Individual Resource
 
 
-c)GCP scope
+# (c)GCP scope
 Organization
    ↓
 Folder
@@ -86,4 +86,4 @@ Individual Resource
 # Employee	       Role	              Permission
 Rahul	           Admin	          Full management
 Priya	          Developer	        Create and update
-Amit	           Viewer	             Read only
+Amit	                 Viewer	             Read only

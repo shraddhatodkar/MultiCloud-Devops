@@ -3,10 +3,10 @@
 1. **Azure CLI Basic Commands**
   # Command	                                                        Purpose
 az version	                     ➜                          Check Azure CLI version
-az login	                     ➜                          Login to Azure
-az logout	                     ➜                          Logout from Azure
+az login	                       ➜                          Login to Azure
+az logout	                       ➜                          Logout from Azure
 az account show	                 ➜                          Display current account
-az account list          	     ➜                          List all subscriptions
+az account list          	       ➜                          List all subscriptions
 az account clear                 ➜                          Clear cached account information
 "az account set --subscription ""SUBSCRIPTION_ID"""	 ➜      Select subscription
 
@@ -20,13 +20,13 @@ az account show --query tenantId -o tsv	 ➜                  Display current Te
 
 3. **Resource Group Commands**
 # Command	                                                                        Purpose
-az group list --output table	                           ➜                   List all resource groups
+az group list --output table	                             ➜                   List all resource groups
 az group create --name shraddha-rg --location centralindia ➜	               Create resource group
-az group show --name shraddha-rg	                       ➜                   Display resource group details
+az group show --name shraddha-rg	                         ➜                   Display resource group details
 az group exists --name shraddha-rg	                       ➜                   Check whether group exists
 az group update --name shraddha-rg --set tags.Owner=Shraddha    ➜              Add or update a tag
 az group delete --name shraddha-rg	                       ➜                   Delete resource group
-az group delete --name shraddha-rg --yes	               ➜                   Delete without confirmation
+az group delete --name shraddha-rg --yes	                 ➜                   Delete without confirmation
 az group export --name shraddha-rg	                       ➜                   Export resource group template
 
 
@@ -34,7 +34,7 @@ az group export --name shraddha-rg	                       ➜                   
 # Command	                                                                               Purpose
 az resource list --output table	                          ➜                    List resources
 az resource show --ids RESOURCE_ID	                      ➜                    Display resource details
-az resource delete --ids RESOURCE_ID	                  ➜                    Delete a resource
+az resource delete --ids RESOURCE_ID	                    ➜                    Delete a resource
 az resource move --destination-group NEW_RG --ids RESOURCE_ID	➜              Move resource to another group
 az resource tag --ids RESOURCE_ID --tags Owner=Shraddha	  ➜                    Add resource tags
 
